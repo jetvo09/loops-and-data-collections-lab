@@ -1,11 +1,9 @@
-pay = 50
-print("Amount Due: ", str(pay))
-user = int(input())
 def main():
-    for user in range(50):
-        if user == (5, 10, 25):
-            pay - user == total
-            total = pay
-        return total
+    amount_due = 50
+    while amount_due > 0:
+        print("Amount Due:", amount_due)
+        coin = int(input("Coin: "))
+        if coin in [5, 10, 25]:
+            amount_due -= coin
+    print("Change Owed:", -amount_due)
 main()
-print(total)
