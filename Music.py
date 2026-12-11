@@ -1,14 +1,15 @@
-vote = input("Enter a musician: ")
+vote = input("Enter a musician: ").lower()
 done = "done"
 artistlist = {}
 artistcount = 0
 while vote != done:
     if vote in artistlist:
-        
-        artistlist.update({vote: artistcount + 1})
-        print(artistlist)
-        
+        artistlist[vote] += 1
     else:
-        artistlist.update({vote: artistcount + 1})
-        print(artistlist)
-    vote = input("Enter a musician: ")
+        artistlist[vote] = 1
+    vote = input("Enter a musician: ").lower()
+print()
+print("Votes")
+print("-------------")
+for artist in sorted(artistlist):
+    print(f"- {artist.title()}: {artistlist[artist]}")
